@@ -1,0 +1,30 @@
+{
+  "packages": [
+    {
+      "name": "android",
+      "maintainer": "mcu4droid",
+      "websiteURL": "https://github.com/mcu4droid/riscv32-esp-elf-android",
+      "email": "",
+      "help": {
+        "online": "https://github.com/mcu4droid/riscv32-esp-elf-android/issues"
+      },
+      "platforms": [],
+      "compilers": [
+        {
+          "name": "riscv32-esp-elf",
+          "version": "16.2.0_20261109",
+          "systems": [
+            {
+              "host": "aarch64-linux-android",
+              "url": "https://github.com/mcu4droid/riscv32-esp-elf-android/releases/download/v16.2.0_20261109/riscv32-esp-elf-16.2.0_20261109-aarch64-linux-android.tar.xz",
+              "archiveFileName": "riscv32-esp-elf-16.2.0_20261109-aarch64-linux-android.tar.xz",
+              "checksum": "SHA-256:46b1ebf9c5901719a78da5c918fd13f089ae715a85a8174727bd892e2e22a15a",
+              "size": "259255872"
+            }
+          ],
+          "index_url": "https://github.com/mcu4droid/riscv32-esp-elf-android/releases/download/v16.2.0_20261109/index.json"
+        }
+      ]
+    }
+  ]
+}
